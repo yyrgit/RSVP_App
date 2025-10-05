@@ -1,0 +1,29 @@
+﻿@model RSVPApp.Models.GuestResponse
+@{
+    ViewData["Title"] = "RSVP Form";
+}
+
+<div class="text-center">
+    <h1 class="fw-bold mb-4">🎊 You're Invited! 🎊</h1>
+    <p class="lead mb-5">Please let us know if you'll be attending.</p>
+
+    <form asp-action="Index" method="post" class="mx-auto" style="max-width: 400px;">
+        <div class="mb-3">
+            <input asp-for="Name" class="form-control" placeholder="Your Name" required />
+        </div>
+        <div class="mb-3">
+            <input asp-for="Email" class="form-control" placeholder="Your Email" required />
+        </div>
+        <div class="mb-3">
+            <input asp-for="Phone" class="form-control" placeholder="Phone Number" required />
+        </div>
+        <div class="mb-3">
+            <select asp-for="WillAttend" class="form-select" required>
+                <option value="">Will you attend?</option>
+                <option value="true">Yes, I’ll be there 🎉</option>
+                <option value="false">Sorry, can’t make it 😢</option>
+            </select>
+        </div>
+        <button type="submit" class="btn btn-light btn-glow w-100 fw-bold">Submit RSVP</button>
+    </form>
+</div>

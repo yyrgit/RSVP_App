@@ -1,0 +1,58 @@
+body {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #333;
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+}
+
+.text-glow {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+}
+
+.bg-gradient-primary {
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+}
+
+.hero-section {
+    color: white;
+    padding: 100px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+    animation: fadeInUp 1.2s ease-in-out;
+}
+
+.btn-glow {
+    background: linear-gradient(90deg, #ff6a00, #ee0979);
+    border: none;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-glow:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.6);
+}
+
+.form-card, .thankyou-card {
+    animation: fadeIn 1s ease-in-out;
+    max-width: 600px;
+    margin: auto;
+}
+
+.fade-in {
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(60px); }
+    to { opacity: 1; transform: translateY(0); }
+}

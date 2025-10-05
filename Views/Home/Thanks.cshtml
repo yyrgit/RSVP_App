@@ -1,0 +1,19 @@
+@model RSVPApp.Models.GuestResponse
+@{
+    ViewData["Title"] = "Thank You";
+}
+
+<div class="text-center mt-5">
+    <h1 class="fw-bold">🎈 Thank You, @Model.Name! 🎈</h1>
+
+    @if (Model.WillAttend == true)
+    {
+        <p class="lead mt-3">We’re thrilled that you’ll be joining us! 🎊</p>
+    }
+    else
+    {
+        <p class="lead mt-3">We’ll miss you this time! 💌</p>
+    }
+
+    <a href="/" class="btn btn-light btn-glow mt-4">Go Back</a>
+</div>

@@ -1,0 +1,27 @@
+@model IEnumerable<RSVPApp.Models.GuestResponse>
+
+@{
+    ViewData["Title"] = "Guest List";
+}
+
+<h2 class="text-center mb-4 fw-bold text-glow">Guest List</h2>
+
+<table class="table table-hover table-bordered bg-white shadow-lg rounded-3">
+    <thead class="table-dark">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Will Attend?</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var r in Model)
+        {
+            <tr>
+                <td>@r.Name</td>
+                <td>@r.Email</td>
+                <td>@(r.WillAttend == true ? "Yes 🎉" : "No ❌")</td>
+            </tr>
+        }
+    </tbody>
+</table>
